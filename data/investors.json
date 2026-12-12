@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T04:31:30.862004+00:00",
+  "last_updated": "2026-12-12T04:22:03.541808+00:00",
   "schema_version": 1,
   "note": "Holdings are populated by scripts/fetch_13f.py. Until the first run, holdings arrays are empty and the UI shows a 'data pending' state.",
   "investors": [
